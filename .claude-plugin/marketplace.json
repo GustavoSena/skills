@@ -1,0 +1,33 @@
+{
+  "name": "gustavo",
+  "owner": {
+    "name": "Gustavo Sena",
+    "email": "gustavo.sm00@gmail.com"
+  },
+  "metadata": {
+    "description": "Gustavo Sena's personal collection of Claude Code skills.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "pull-requests",
+      "description": "Pull request workflow: write the description, review the PR, and follow the review through to resolution.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/pull-requests/pr-description",
+        "./skills/pull-requests/pr-review-loop",
+        "./skills/pull-requests/pr-watch"
+      ]
+    },
+    {
+      "name": "code-craft",
+      "description": "Opinionated rules for how code itself should read.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/code-craft/code-comments"
+      ]
+    }
+  ]
+}
